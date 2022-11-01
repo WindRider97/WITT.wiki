@@ -1,1 +1,1 @@
-![witt_maquette drawio](https://user-images.githubusercontent.com/81307181/199221181-d3d9ceb9-dae3-4974-a262-1f43fceaac86.svg)
+![witt_maquette drawio](https://user-images.githubusercontent.com/81307181/199222334-b23aa896-cfa4-4afc-a291-f8bb3af9b204.svg)
