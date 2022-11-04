@@ -9,6 +9,7 @@
 ## Conception
 - [Schémas UML]()
 - [Maquettes](https://github.com/WindRider97/WITT/wiki/Maquettes)
+- [Schéma DB](https://github.com/WindRider97/WITT/wiki/Sch%C3%A9ma-DB)
 
 ## Réalisation
 - [Code source]()
