@@ -4,7 +4,7 @@
 - [Cahier des charges](https://github.com/WindRider97/WITT/wiki/Cahier-des-charges)
 
 ## Planification
-- [Gantt]()
+- [Gantt](https://github.com/WindRider97/WITT/wiki/Gantt)
 
 ## Conception
 - [Schémas UML]()
